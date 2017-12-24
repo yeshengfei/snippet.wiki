@@ -14,3 +14,10 @@ Promise.all([
   // 请求A和请求B的返回在 resp的数组中，[resolveA, resolveB]  
 })
 ```
+
+
+### 快速查找数组中某个特定元素
+``` javascript
+[{ id: 1, value: 'a1' }, { id: 2, value: 'a2' }].searchData.find((n) => n.id == 2)
+// 返回 { id: 2, value: 'a2' }
+```
