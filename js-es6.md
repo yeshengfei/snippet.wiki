@@ -18,6 +18,7 @@ Promise.all([
 
 ### 快速查找数组中某个特定元素
 ``` javascript
-[{ id: 1, value: 'a1' }, { id: 2, value: 'a2' }].searchData.find((n) => n.id == 2)
+var searchData = [{ id: 1, value: 'a1' }, { id: 2, value: 'a2' }]
+searchData.find((n) => n.id == 2)
 // 返回 { id: 2, value: 'a2' }
 ```
